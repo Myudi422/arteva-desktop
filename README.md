@@ -1,57 +1,57 @@
 # Arteva
 
-Creative Design Studio for Windows. Create social media designs and carousels with AI-assisted generation, editable layers, brand assets and PSD export.
+Studio desain kreatif untuk Windows. Buat desain dan carousel dengan bantuan AI, kelola layer, gunakan identitas brand, dan ekspor ke PSD.
 
-![Arteva banner](media/Arteva-Banner.png)
+![Banner Arteva](media/Arteva-Banner.png)
 
-## Download
+## Unduh
 
-[Download the latest Windows x64 installer](https://github.com/Myudi422/arteva-desktop/releases/latest)
+[Unduh installer Windows x64 terbaru](https://github.com/Myudi422/arteva-desktop/releases/latest)
 
-Run the installer, choose an installation location and open Arteva.
+Jalankan installer, pilih lokasi pemasangan, lalu buka Arteva.
 
-## Features
+## Fitur
 
-- **GPT Design** — Generate visuals from briefs and reference images using your ChatGPT account.
-- **AI Expand** — Extend canvas imagery with contextual AI.
-- **Brand Kit** — Keep logos, colors, typography and guidelines together.
-- **Auto Workflow** — Process multiple artboards and designs with progress tracking.
-- **Layer Editor** — Edit text, shapes, transforms, masks and clipping.
-- **PSD Export** — Export individual artboards or multiple artboards in one layered PSD. Complex effects and generated images remain rasterized.
-- **Workspace Sync** — Link a local folder or Google Drive Desktop folder for workspace snapshots and recovery.
-- **Browser** — Browse references and manage tabs from the studio or home screen.
+- **GPT Design** — Buat visual dari brief dan gambar referensi melalui akun ChatGPT.
+- **AI Expand** — Perluas kanvas sesuai konteks gambar.
+- **Brand Kit** — Simpan logo, warna, tipografi, dan panduan brand.
+- **Auto Workflow** — Proses beberapa artboard dan desain sekaligus dengan pemantauan progres.
+- **Editor Layer** — Edit teks, bentuk, transformasi, mask, dan clipping.
+- **Ekspor PSD** — Ekspor satu atau beberapa artboard dalam PSD berlayer. Gambar AI dan efek kompleks tetap berupa piksel.
+- **Sinkronisasi Workspace** — Tautkan folder lokal atau Google Drive Desktop untuk menyimpan versi workspace dan memulihkan desain.
+- **Browser** — Kelola tab referensi dari beranda atau editor.
 
-## Screenshots
+## Pratinjau
 
-### Home
-![Arteva home](media/arteva-home.png)
+### Beranda
+![Beranda Arteva](media/arteva-home.png)
 
 ### Editor
-![Arteva editor](media/arteva-editor.png)
+![Editor Arteva](media/arteva-editor.png)
 
-### PSD export
-![Arteva export](media/arteva-export.png)
+### Ekspor PSD
+![Ekspor PSD](media/arteva-export.png)
 
-## Requirements
+## Persyaratan
 
 - Windows x64
 - Microsoft Edge WebView2 Runtime
-- Internet access and a ChatGPT account for AI generation
-- Google Drive Desktop and a synchronized folder if you want Drive-based sync
-- Adobe Photoshop is optional for opening and editing exported PSD files
+- Internet dan akun ChatGPT untuk generate AI
+- Google Drive Desktop dan folder tersinkron jika menggunakan Drive
+- Adobe Photoshop opsional untuk mengedit hasil PSD
 
-## Getting started
+## Cara mulai
 
-1. Install Arteva from Releases.
-2. Create a design and enter your brief.
-3. Add references or a brand kit as needed.
-4. Generate, edit layers and export your work.
-5. To restore on another computer, sync the master folder with Drive Desktop and link it in Arteva. Empty workspaces can restore the latest available snapshot. Existing workspaces offer recovery from history.
+1. Pasang Arteva dari halaman Releases.
+2. Buat desain dan tulis brief.
+3. Tambahkan referensi atau Brand Kit bila diperlukan.
+4. Generate, edit layer, lalu ekspor hasilnya.
+5. Untuk pindah perangkat, tunggu sinkronisasi Drive selesai dan tautkan folder master yang sama. Workspace kosong dapat memulihkan versi terbaru yang tersedia. Workspace berisi data menyediakan pilihan pemulihan melalui riwayat.
 
-## Updates
+## Pembaruan
 
-Installed copies can check GitHub Releases from Settings. Keep the app open until active AI jobs finish before installing an update.
+Versi terpasang dapat memeriksa rilis GitHub dari Pengaturan. Selesaikan proses AI yang sedang berjalan sebelum memasang pembaruan.
 
-## Distribution
+## Distribusi
 
-This repository distributes the Windows installer and promotional materials. Application source code and personal workspaces are kept separately.
+Repositori ini menyediakan installer Windows dan materi promosi. Source code aplikasi serta workspace pribadi disimpan terpisah.
