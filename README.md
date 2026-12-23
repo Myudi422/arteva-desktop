@@ -1,23 +1,23 @@
 # Arteva · Dari satu brief ke satu carousel, sampai PSD
 
-**Tulis brief di Arteva, buat visual dengan ChatGPT, lalu rapikan tiap layer di desktop.** Gratis untuk Windows dan macOS.
+**Tulis brief di Arteva, buat & revisi visual dengan ChatGPT, lalu rapikan tiap layer di desktop.** Gratis untuk Windows dan macOS.
 
-[**Unduh untuk Windows dan macOS**](https://github.com/Myudi422/arteva-desktop/releases/latest) · [Cara mulai](#cara-mulai) · [♡ Dukung Arteva](https://sociabuzz.com/arteva/support)
+[**Unduh untuk Windows dan macOS (v2.3.15)**](https://github.com/Myudi422/arteva-desktop/releases/latest) · [Cara mulai](#cara-mulai) · [♡ Dukung Arteva](https://sociabuzz.com/arteva/support)
 
 ![Arteva untuk Windows](media/Arteva-Banner.png)
 
 ## Biasanya pindah dari ChatGPT ke Canva, lalu ke Photoshop?
 
-Coba kerjakan satu carousel di Arteva. Ambil referensi dari browser bawaan, pakai warna dan tipografi brand, lalu buat gambar untuk beberapa slide sekaligus. Kamu bisa lanjut mengerjakan desain lain sambil menunggu. Saat perlu sentuhan akhir di Photoshop, ekspor seluruh carousel ke satu PSD berlayer.
+Coba kerjakan satu carousel di Arteva. Ambil referensi dari browser bawaan (bahkan langsung **Smart Replace** ke objek terpilih), pakai warna dan tipografi brand, buat gambar untuk beberapa slide sekaligus dengan warna latar berbeda per slide, lalu revisi langsung di artboard. Saat perlu sentuhan akhir di Photoshop, ekspor seluruh carousel ke satu PSD berlayer.
 
 Arteva bisa jadi alternatif Canva dan Photoshop untuk pekerjaan desain konten sehari-hari. Kamu tidak perlu memasang keduanya untuk memakai Arteva.
 
 ## Coba buat carousel tiga slide
 
-1. **Tulis brief.** Pilih *Carousel*, lalu tulis tiga bagian seperti contoh di bawah. Arteva mendeteksi nomor slide secara otomatis.
-2. **Pilih referensi.** Lampirkan foto produk hanya ke Slide 1. Pilih *Semua* untuk referensi gaya yang berlaku di tiap slide.
+1. **Tulis brief & pilih warna latar.** Pilih *Carousel*, lalu tulis tiga bagian seperti contoh di bawah. Atur **Warna latar** tiap slide (ikuti palet Brand Kit, putih polos, gelap, atau warna custom) agar variasi carousel makin dinamis.
+2. **Pilih referensi & Aset Brand.** Lampirkan file lokal atau ambil langsung dari **Aset Brand** untuk Slide 1 saja atau *Semua* slide.
 3. **Atur identitas visual.** Pilih Brand Kit. Jika ada logo di atas, besarkan margin atas agar judul punya ruang.
-4. **Generate dan edit.** Jalankan beberapa artboard sekaligus. Tambahkan harga, tanggal, dan CTA sebagai layer teks agar mudah direvisi.
+4. **Generate, revisi langsung, dan edit.** Jalankan beberapa artboard sekaligus. Revisi langsung lewat composer 2 baris di artboard (pilih `Kanvas` atau `Objek`, toggle `Brand Kit` & `Transparan`, atau tempel file referensi).
 5. **Ekspor.** Simpan PNG atau JPG untuk diposting, atau pilih **3 artboard · 1 PSD** untuk diserahkan ke desainer.
 
 > **Slide 1** — Es kopi kelapa, menu baru minggu ini. Foto gelas besar dengan latar krem.  
@@ -45,8 +45,9 @@ Setelah selesai, geser elemen untuk memeriksa area di belakangnya. AI memperkira
 Pilih **Brand** untuk memakai panduan brand tanpa mengirim kanvas, **Artboard** untuk membahas brief dan tampilan kanvas aktif, atau **Bebas** untuk memulai tanpa konteks brand otomatis.
 
 1. Tulis “Buat tiga slide untuk peluncuran menu kopi kelapa”. Periksa dan edit rencana tiap slide sebelum menekan **Generate**.
-2. Aktifkan impor otomatis jika tiap hasil perlu masuk ke artboard baru. Kamu bisa menjeda antrean dan melanjutkannya kemudian.
-3. Untuk menyambung kampanye, tulis “Tambahkan dua slide tentang promo akhir pekan”. Periksa jumlah slide di rencana baru. Gunakan **Topik baru** saat berganti konsep.
+2. Lampirkan gambar/dokumen atau ambil dari **Aset Brand**, lalu gunakan **tag `@1`, `@2`, dst.** (klik chip atau ketik `@`) agar ChatGPT merujuk lampiran secara akurat.
+3. Aktifkan impor otomatis jika tiap hasil perlu masuk ke artboard baru. Kamu bisa menjeda antrean dan melanjutkannya kemudian.
+4. Untuk menyambung kampanye, tulis “Tambahkan dua slide tentang promo akhir pekan”. Gunakan **Topik baru** saat berganti konsep.
 
 Di beranda, buka **Riwayat chat** untuk melihat proses AI dan kembali ke desain serta artboard asal. Panel penyimpanan menampilkan penggunaan media per proyek dan desain. Media yang dipakai bersama dihitung sekali pada total workspace.
 
@@ -54,21 +55,22 @@ Di beranda, buka **Riwayat chat** untuk melihat proses AI dan kembali ke desain 
 
 | Fitur | Yang bisa kamu lakukan |
 | --- | --- |
-| **Browser bawaan** | Temukan gambar, lalu masukkan langsung ke artboard atau lampirkan ke brief. Tab tetap tersedia saat berganti desain. |
-| **Brand Kit & Asisten Brand** | Pisahkan palet, font, logo, watermark, dan panduan tiap klien. Diskusikan contoh visual dengan AI, revisi dalam percakapan yang sama, lalu impor bagian yang kamu pilih. |
-| **GPT Design** | Buat visual dari brief dan referensi menggunakan akun ChatGPT milikmu. Pilih mode dengan teks atau buat latarnya dulu dan susun teks sendiri. |
-| **Auto Margin** | Desain baru dimulai dengan margin 120 px kecuali ada preset khusus. Desain lama tetap memakai nilai sebelumnya. Atur jarak atas, bawah, kiri, dan kanan sebagai panduan penempatan teks untuk AI. Latar tetap bisa memenuhi kanvas. Periksa hasilnya karena posisi teks AI bisa berbeda dari panduan. |
-| **Antrean per desain** | Pantau progres dari beranda atau editor dan aktifkan notifikasi Windows saat proses selesai. |
+| **Browser multi-profil & Smart Replace** | Jelajahi referensi dengan sesi persisten dan mode Hemat RAM. Ambil gambar halaman lalu pilih 3 aksi cepat: masukkan ke artboard, **Smart Replace** (ganti objek/frame terpilih tanpa menghilangkan layering), atau lampirkan ke Brief. |
+| **Brand Kit & Pustaka Aset** | Pisahkan palet, font, logo, watermark, dan panduan tiap klien. Seluruh galeri Pustaka/Aset juga mendukung 3 aksi cepat termasuk **Smart Replace**. |
+| **GPT Design & Warna Latar per Slide** | Buat visual dari brief, warna latar per artboard, dan referensi menggunakan akun ChatGPT milikmu. Pilih mode dengan teks atau latar bersih tanpa teks. |
+| **Revisi Langsung di Artboard** | Composer 2 baris melayang di bawah kanvas (bisa disembunyikan dari tombol ikon Asisten di samping Margin): auto-switch ke `Objek` saat layer dipilih, toggle `Brand Kit` ON/OFF, toggle `Transparan` ON/OFF, lampiran PNG/JPG/WebP/PDF/DOCX/TXT/MD, serta mempertahankan clipping & layering penuh. |
+| **Auto Margin & Command Palette** | Desain baru dimulai dengan margin 120 px kecuali ada preset khusus. Tekan **`Ctrl+K`** untuk membuka Command Palette dan mengakses semua perintah editor dengan cepat. |
+| **Antrean paralel multi-akun** | Pantau progres real-time dari beranda atau editor, auto-switch akun saat limit, dan aktifkan notifikasi saat selesai. |
 
 ## Edit bagian yang perlu diubah
 
 ![Editor Arteva dengan artboard, panel properti, dan layer](media/arteva-editor.png)
 
-- **Remove BG** menghapus latar melalui layanan eksternal CleanBG. Gunakan gambar yang boleh dikirim ke layanan tersebut.
-- **AI Expand** memperluas latar mengikuti gambar yang sudah ada. Gunakan untuk mengubah komposisi tanpa meregangkan foto.
-- **Seleksi dan Lasso** menentukan area untuk membuat objek AI. Isi artboard menjadi referensi gaya visualnya.
-- **Layer mask dan brush** membantu menyamarkan tepi objek. Sapukan brush lembut untuk transisi halus atau gunakan brush keras untuk batas tegas.
-- **Pen Tool, teks, dan bentuk** memberi kontrol atas detail. Pakai font lokal, putar objek, atur posisi dan ukuran, atau salin elemen ke posisi yang sama di artboard lain.
+- **Remove BG Lokal (Offline AI)** memisahkan latar belakang presisi tinggi langsung di komputermu memakai model **ORMBG (ONNX 1024×1024)** dengan penghalusan tepi rambut & detail — cepat, privat tanpa kirim gambar ke pihak ketiga, dan melepas RAM otomatis saat tidak dipakai.
+- **AI Expand** memperluas latar mengikuti gambar yang sudah ada untuk mengubah komposisi tanpa meregangkan foto.
+- **Seleksi & Lasso AI (`M` / `L`)** hadir dengan composer 2 baris melayang (`Objek` transparan, `Hapus` objek/inpaint, dan `Latar` seleksi) lengkap dengan lampiran file/Aset Brand.
+- **Layer, Grup & Mask** mendukung seret layer masuk/keluar grup, auto-scroll ke layer terpilih, clipping mask, serta brush mask lembut/keras di posisi layer terpilih.
+- **Poster Text FX, Pen Tool & Bentuk** mendukung teks gradasi, outer glow, stroke keluar yang bersih, font lokal/impor, rotasi, dan salin elemen ke artboard lain.
 
 ## Serahkan satu PSD untuk seluruh carousel
 
@@ -80,13 +82,13 @@ Ekspor artboard satu per satu atau gabungkan dalam satu PSD. Layer teks dan bent
 
 Unduh [rilis terbaru](https://github.com/Myudi422/arteva-desktop/releases/latest) sesuai perangkatmu.
 
-**Windows x64 dan ARM64** memakai satu installer EXE yang memilih arsitektur otomatis. Siapkan [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) dan pilih lokasi pemasangan.
+**Windows x64 dan ARM64** memakai satu installer EXE yang memilih arsitektur otomatis. Siapkan [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/) dan pilih lokasi pemasangan. Untuk versi terpasang, pembaruan berikutnya bisa diunduh dan dipasang **langsung dari dalam aplikasi** lewat **Pengaturan → Cek pembaruan**.
 
 **macOS 14 atau lebih baru** mendukung Intel dan Apple Silicon dalam satu DMG. Seret Arteva ke Applications. Pembaruan Mac masih manual. Aplikasi memakai tanda tangan ad hoc dan belum dinotarisasi Apple. Periksa SHA-256 di [halaman rilis](https://github.com/Myudi422/arteva-desktop/releases/latest) dan baca [panduan Apple](https://support.apple.com/en-us/102445) jika macOS menampilkan peringatan.
 
 Untuk fitur AI, sambungkan akun ChatGPT di **Pengaturan**. Fitur ini memerlukan internet dan mengikuti akses serta kuota akunmu. Arteva gratis dan tidak menyertakan langganan ChatGPT.
 
-Proyek disimpan di workspace lokal. Saat memakai AI, brief dan referensi yang dipakai untuk permintaan tersebut dikirim ke ChatGPT.
+Proyek disimpan di workspace lokal. Saat memakai fitur AI ChatGPT, brief dan referensi yang dipakai untuk permintaan tersebut dikirim ke ChatGPT (sedangkan Remove BG berjalan 100% lokal di perangkat).
 
 ### Pindah perangkat dan pembaruan
 
