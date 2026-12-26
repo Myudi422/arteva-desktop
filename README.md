@@ -1,8 +1,8 @@
 # Arteva · Studio Desain AI Desktop (ChatGPT, Gemini & AI Lokal)
 
-**Dari satu brief menjadi satu carousel siap tayang — lengkap dengan ChatGPT & Gemini, AI lokal offline (Remove BG, Upscale 4×, Magic Eraser), hingga ekspor PSD berlayer & video MP4.** Gratis untuk Windows dan macOS.
+**Dari satu brief menjadi satu carousel siap tayang — lengkap dengan ChatGPT & Gemini, AI lokal offline (Remove BG, Upscale 4×, Magic Eraser), berbagi file `.arteva`, hingga ekspor PSD berlayer & video MP4.** Tersedia untuk Windows dan macOS.
 
-[**Unduh Rilis Terbaru (v2.3.22)**](https://github.com/Myudi422/arteva-desktop/releases/latest) · [Syarat Pemakaian](#syarat-pemakaian) · [Cara Mulai](#cara-mulai) · [Lapor Bug / Issue](https://github.com/Myudi422/arteva-desktop/issues) · [♡ Dukung Arteva](https://sociabuzz.com/arteva/support)
+[**Situs Resmi (arteva.ai.id)**](https://arteva.ai.id) · [**Unduh Rilis Terbaru (v2.3.26)**](https://github.com/Myudi422/arteva-desktop/releases/latest) · [Syarat Pemakaian](#syarat-pemakaian) · [Cara Mulai](#cara-mulai) · [Lapor Bug / Issue](https://github.com/Myudi422/arteva-desktop/issues)
 
 ![Arteva untuk Windows dan macOS](media/Arteva-Banner.png)
 
@@ -12,9 +12,10 @@ Biasanya harus bolak-balik antara ChatGPT/Gemini, Canva, lalu Photoshop untuk bi
 
 - **Multi-Engine AI (ChatGPT & Gemini):** pilih engine langsung di Generate, Revisi, AI Expand, Chat, Brand Kit AI, serta Brief/Slide AI di Beranda — cukup 1 profil browser bersama per akun.
 - **AI Lokal 100% Offline (Tanpa Kuota):** **Remove BG** (ORMBG), **Upscale 2× / 4×** (Real-ESRGAN + pembanding slider Before/After), dan **Magic Eraser** (MI-GAN kuas hapus objek).
+- **Berbagi & Buka File `.arteva`:** kemas satu desain lengkap beserta seluruh foto, aset, dan brand kit menjadi 1 file `.arteva` terkompresi lossless. Dilengkapi ikon Arteva di Explorer/Finder — cukup double-click untuk langsung membuka, dan setiap perubahan otomatis tersimpan kembali ke file tersebut.
+- **Impor Brand Kit dari ChatGPT / Gemini:** sudah punya brand guideline di Project ChatGPT atau Gemini? Klik **Salin prompt konversi** di modal *Impor Brand Kit*, tempel di project kamu, lalu tempel hasilnya untuk langsung menjadi Brand Kit di Arteva.
 - **Editor Layer & Ekspor Profesional:** kelola layer, grup, teks, mask, video MP4, hingga ekspor seluruh carousel ke **PNG, JPG, video MP4 H.264, atau 1 file PSD berlayer**.
-- **Welcome Screen & Tour Interaktif:** panduan perdana bergaya bento di Beranda & Editor yang langsung menjelaskan setiap tab dan fitur utama.
-- **Data Tetap di Komputermu:** proyek, brand kit, dan aset tersimpan lokal (dengan opsi sinkronisasi via Google Drive Desktop).
+- **Sinkronisasi Lintas Perangkat Lebih Rapi:** proyek, brand kit, dan aset tersimpan lokal dengan opsi sinkronisasi via Google Drive Desktop — riwayat otomatis menjaga 5 versi terbaru dan menandai simpanan dari perangkat berbeda agar tidak saling timpa.
 
 ---
 
@@ -31,7 +32,6 @@ Biasanya harus bolak-balik antara ChatGPT/Gemini, Canva, lalu Photoshop untuk bi
 - Login dilakukan langsung di dalam browser internal Arteva (**Pengaturan** atau popup login saat memakai fitur AI).
 - Satu profil browser di Arteva menyimpan sesi ChatGPT dan Gemini sekaligus — tidak perlu buat profil ganda.
 - Kecepatan, akses model, dan batas pemakaian mengikuti **kuota serta kebijakan konten** dari akun ChatGPT / Gemini milikmu.
-- **Catatan:** Arteva gratis dan **tidak** menyertakan langganan ChatGPT Plus maupun Gemini Advanced.
 
 ### 3. Syarat Fitur AI Lokal (Remove BG, Upscale 2×/4×, Magic Eraser)
 - **Tidak wajib login** akun AI dan **tidak memakan kuota** ChatGPT/Gemini.
@@ -42,11 +42,11 @@ Biasanya harus bolak-balik antara ChatGPT/Gemini, Canva, lalu Photoshop untuk bi
 
 ## Alur Kerja Singkat: Dari Brief ke Carousel
 
-1. **Tulis brief & atur ukuran.** Pilih *Single post* atau *Carousel*, lalu tulis ide singkat atau klik **Buat Brief AI / Susun Slide AI** (mendukung **ChatGPT** & **Gemini**).
-2. **Pasang identitas brand & referensi.** Pilih **Brand Kit** (palet warna, font, logo, watermark, aturan visual), atur warna latar per slide, dan lampirkan file atau **Aset Brand**.
+1. **Tulis brief & atur ukuran.** Pilih *Single post* atau *Carousel*, lalu tulis ide singkat atau klik **Buat Brief AI / Susun Slide AI** (mendukung **ChatGPT** & **Gemini**). Kamu juga bisa langsung klik tombol `+` di topbar untuk **Desain baru** atau **Buka file `.arteva`**.
+2. **Pasang identitas brand & referensi.** Pilih **Brand Kit** (atau impor langsung dari guideline ChatGPT/Gemini), atur warna latar per slide, dan lampirkan file atau **Aset Brand**.
 3. **Generate & Revisi langsung di artboard.** Buat gambar lewat **ChatGPT** atau **Gemini** (popup pilihan engine muncul ringkas saat kirim jika keduanya login). Revisi objek atau seluruh kanvas lewat composer melayang di bawah artboard.
 4. **Rapikan dengan AI Lokal & Editor.** Pisahkan elemen dengan **Magic Layers**, hapus latar (**Remove BG**), pertajam gambar (**Upscale 2×/4×**), bersihkan noda (**Magic Eraser**), atau perluas bidang (**AI Expand**).
-5. **Ekspor.** Simpan sebagai **PNG, JPG, video MP4 (H.264)**, atau **1 PSD berlayer** untuk seluruh carousel.
+5. **Ekspor atau Bagikan.** Simpan sebagai **PNG, JPG, video MP4 (H.264)**, **1 PSD berlayer**, atau kemas menjadi file **`.arteva`** untuk dibagikan ke tim/klien.
 
 > **Contoh brief Carousel 3 slide:**  
 > **Slide 1** — Es kopi kelapa, menu baru minggu ini. Foto gelas besar dengan latar krem.  
@@ -63,10 +63,11 @@ Biasanya harus bolak-balik antara ChatGPT/Gemini, Canva, lalu Photoshop untuk bi
 | --- | --- |
 | **Multi-Engine AI (ChatGPT & Gemini)** | Generate Artboard, Multi-Slide, Revisi, AI Expand, Chat, Brand Kit AI, dan Brief/Slide AI. Dilengkapi deteksi login otomatis, unggah multi-lampiran, batal sinkron, dan hapus riwayat otomatis. |
 | **AI Lokal Offline** | **Remove BG** (ORMBG 1024×1024), **Upscale 2× / 4×** (Real-ESRGAN + slider Before/After + salin layer baru), dan **Magic Eraser** (MI-GAN kuas hapus objek) dengan WebGPU + fallback CPU. |
+| **Berbagi Desain (`.arteva`)** | Ekspor 1 desain lengkap beserta foto & brand kit ke file `.arteva` terkompresi lossless. Mendukung ikon file di Explorer/Finder, buka via double-click, dan auto-simpan saat diedit. |
+| **Brand Kit & Impor dari AI** | Simpan identitas brand per klien, ekspor/impor Brand Kit, serta **Salin prompt konversi** untuk mengubah brand guideline dari Project ChatGPT / Gemini menjadi Brand Kit Arteva. |
 | **Magic Layers & Seleksi AI** | Pisahkan teks, ikon, objek, dan latar gambar menjadi layer terpisah; Seleksi & Lasso AI (`M` / `L`) untuk objek transparan, hapus area, atau ganti latar. |
-| **Chat Kontekstual & Brand Kit** | Mode **Brand**, **Artboard**, dan **Bebas** dengan tag lampiran `@1, @2…`, rencana carousel otomatis, dan penyimpanan Brand Kit per klien. |
-| **Browser Bawaan & Smart Replace** | Jelajahi referensi dengan sesi persisten & 3 aksi cepat: sisipkan ke kanvas, **Smart Replace** (ganti isi frame tanpa merusak layering), atau lampirkan ke Brief. |
-| **Editor & Video MP4** | Layer & grup, clipping mask, brush mask, Pen Tool, Poster Text FX (gradasi, glow, stroke), Command Palette (`Ctrl+K`), Welcome Tour interaktif, serta layer & ekspor video MP4 H.264. |
+| **Sinkronisasi Lintas Perangkat** | Tautkan folder Google Drive Desktop dengan batas otomatis 5 versi riwayat terbaru dan deteksi simpanan dari perangkat lain agar pekerjaan tidak saling timpa. |
+| **Editor & Video MP4** | Layer & grup, clipping mask, brush mask & Magic Eraser bergaya floating pill, Pen Tool, Poster Text FX (gradasi, glow, stroke), Command Palette (`Ctrl+K`), serta layer & ekspor video MP4 H.264. |
 
 ![Editor Arteva dengan artboard, panel properti, dan layer](media/arteva-editor.png)
 
@@ -76,11 +77,11 @@ Biasanya harus bolak-balik antara ChatGPT/Gemini, Canva, lalu Photoshop untuk bi
 
 ## Cara Mulai & Instalasi
 
-1. Unduh installer dari [halaman Releases terbaru](https://github.com/Myudi422/arteva-desktop/releases/latest):
-   - **Windows (x64 & ARM64):** `Arteva-Setup-2.3.22.exe` — arsitektur terdeteksi otomatis. Pembaruan berikutnya bisa langsung dari **Pengaturan → Cek pembaruan**.
-   - **macOS 14+ (Intel & Apple Silicon):** `Arteva-2.3.22-universal.dmg` — seret Arteva ke *Applications*. Karena memakai tanda tangan ad-hoc (belum dinotarisasi Apple), izinkan sekali lewat *System Settings → Privacy & Security* ([panduan Apple](https://support.apple.com/en-us/102445)) dan cek SHA-256 di halaman rilis.
-2. Saat pertama buka, ikuti **Welcome Tour** singkat untuk mengenal Beranda, Editor, dan tombol login akun AI.
-3. Untuk sinkronisasi lintas perangkat (opsional), tautkan folder dari **Google Drive Desktop** di **Pengaturan**. Hindari mengedit proyek yang sama di dua perangkat secara bersamaan.
+1. Unduh installer dari [halaman Releases terbaru](https://github.com/Myudi422/arteva-desktop/releases/latest) atau kunjungi [arteva.ai.id](https://arteva.ai.id):
+   - **Windows (x64 & ARM64):** `Arteva-Setup-2.3.26.exe` — arsitektur terdeteksi otomatis. Pembaruan berikutnya bisa langsung dari **Pengaturan → Cek pembaruan**.
+   - **macOS 14+ (Intel & Apple Silicon):** `Arteva-2.3.26-universal.dmg` — seret Arteva ke *Applications*. Karena memakai tanda tangan ad-hoc (belum dinotarisasi Apple), izinkan sekali lewat *System Settings → Privacy & Security* ([panduan Apple](https://support.apple.com/en-us/102445)).
+2. Saat pertama buka, masuk dengan akun Google lalu ikuti **Welcome Tour** singkat untuk mengenal Beranda, Editor, dan tombol login akun AI.
+3. Untuk sinkronisasi lintas perangkat (opsional), tautkan folder dari **Google Drive Desktop** di **Pengaturan**.
 
 ---
 
@@ -100,15 +101,9 @@ Menemukan error, proses AI macet, tampilan aneh, atau punya ide fitur baru? Sila
 
 Agar kendala bisa cepat direproduksi dan diperbaiki, sertakan poin berikut saat membuat **[Issue baru](https://github.com/Myudi422/arteva-desktop/issues/new)**:
 
-1. **Versi Arteva & OS:** misalnya `v2.3.22 · Windows 11 x64` atau `macOS 15 Apple Silicon`.
-2. **Fitur & Engine yang dipakai:** misalnya `Generate / Revisi / Chat / Upscale Lokal` dan engine `ChatGPT` atau `Gemini`.
+1. **Versi Arteva & OS:** misalnya `v2.3.26 · Windows 11 x64` atau `macOS 15 Apple Silicon`.
+2. **Fitur & Engine yang dipakai:** misalnya `Generate / Revisi / Chat / Upscale Lokal / Impor .arteva` dan engine `ChatGPT` atau `Gemini`.
 3. **Langkah kejadian:** apa yang diklik, pakai lampiran atau tidak, dan hasil yang diharapkan vs yang terjadi.
 4. **Screenshot atau log error:** klik **Lihat log error** di Arteva lalu tempelkan isinya *(hapus info pribadi/email jika ada)*.
 
----
-
-## ♡ Dukung Arteva
-
-Jika Arteva membantu pekerjaan desainmu jadi lebih cepat, kamu bisa [mendukung pengembangannya lewat SociaBuzz](https://sociabuzz.com/arteva/support). Donasi bersifat sukarela — seluruh fitur Arteva tetap gratis digunakan.
-
-*Repositori ini berisi panduan, halaman rilis, dan pelacakan Issue untuk pengguna Arteva. Installer tersedia di halaman [Releases](https://github.com/Myudi422/arteva-desktop/releases/latest).*
+*Repositori ini berisi panduan, halaman rilis, dan pelacakan Issue untuk pengguna Arteva. Kunjungi [arteva.ai.id](https://arteva.ai.id) atau unduh installer di halaman [Releases](https://github.com/Myudi422/arteva-desktop/releases/latest).*
