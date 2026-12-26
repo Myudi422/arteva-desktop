@@ -2,7 +2,7 @@
 
 **Dari satu brief menjadi satu carousel siap tayang — lengkap dengan ChatGPT & Gemini, AI lokal offline (Remove BG, Upscale 4×, Magic Eraser), berbagi file `.arteva`, hingga ekspor PSD berlayer & video MP4.** Tersedia untuk Windows dan macOS.
 
-[**Situs Resmi (arteva.ai.id)**](https://arteva.ai.id) · [**Unduh Rilis Terbaru (v2.3.26)**](https://github.com/Myudi422/arteva-desktop/releases/latest) · [Syarat Pemakaian](#syarat-pemakaian) · [Cara Mulai](#cara-mulai) · [Lapor Bug / Issue](https://github.com/Myudi422/arteva-desktop/issues)
+[**Situs Resmi (arteva.ai.id)**](https://arteva.ai.id) · [**Unduh Rilis Terbaru (v2.3.28)**](https://github.com/Myudi422/arteva-desktop/releases/latest) · [Syarat Pemakaian](#syarat-pemakaian) · [Cara Mulai](#cara-mulai) · [Lapor Bug / Issue](https://github.com/Myudi422/arteva-desktop/issues)
 
 ![Arteva untuk Windows dan macOS](media/Arteva-Banner.png)
 
@@ -78,8 +78,8 @@ Biasanya harus bolak-balik antara ChatGPT/Gemini, Canva, lalu Photoshop untuk bi
 ## Cara Mulai & Instalasi
 
 1. Unduh installer dari [halaman Releases terbaru](https://github.com/Myudi422/arteva-desktop/releases/latest) atau kunjungi [arteva.ai.id](https://arteva.ai.id):
-   - **Windows (x64 & ARM64):** `Arteva-Setup-2.3.26.exe` — arsitektur terdeteksi otomatis. Pembaruan berikutnya bisa langsung dari **Pengaturan → Cek pembaruan**.
-   - **macOS 14+ (Intel & Apple Silicon):** `Arteva-2.3.26-universal.dmg` — seret Arteva ke *Applications*. Karena memakai tanda tangan ad-hoc (belum dinotarisasi Apple), izinkan sekali lewat *System Settings → Privacy & Security* ([panduan Apple](https://support.apple.com/en-us/102445)).
+   - **Windows (x64 & ARM64):** `Arteva-Setup-2.3.28.exe` — arsitektur terdeteksi otomatis. Pembaruan berikutnya bisa langsung dari **Pengaturan → Cek pembaruan**.
+   - **macOS 14+ (Intel & Apple Silicon):** `Arteva-2.3.28-universal.dmg` — seret Arteva ke *Applications*. Karena memakai tanda tangan ad-hoc (belum dinotarisasi Apple), izinkan sekali lewat *System Settings → Privacy & Security* ([panduan Apple](https://support.apple.com/en-us/102445)).
 2. Saat pertama buka, masuk dengan akun Google lalu ikuti **Welcome Tour** singkat untuk mengenal Beranda, Editor, dan tombol login akun AI.
 3. Untuk sinkronisasi lintas perangkat (opsional), tautkan folder dari **Google Drive Desktop** di **Pengaturan**.
 
@@ -101,7 +101,7 @@ Menemukan error, proses AI macet, tampilan aneh, atau punya ide fitur baru? Sila
 
 Agar kendala bisa cepat direproduksi dan diperbaiki, sertakan poin berikut saat membuat **[Issue baru](https://github.com/Myudi422/arteva-desktop/issues/new)**:
 
-1. **Versi Arteva & OS:** misalnya `v2.3.26 · Windows 11 x64` atau `macOS 15 Apple Silicon`.
+1. **Versi Arteva & OS:** misalnya `v2.3.28 · Windows 11 x64` atau `macOS 15 Apple Silicon`.
 2. **Fitur & Engine yang dipakai:** misalnya `Generate / Revisi / Chat / Upscale Lokal / Impor .arteva` dan engine `ChatGPT` atau `Gemini`.
 3. **Langkah kejadian:** apa yang diklik, pakai lampiran atau tidak, dan hasil yang diharapkan vs yang terjadi.
 4. **Screenshot atau log error:** klik **Lihat log error** di Arteva lalu tempelkan isinya *(hapus info pribadi/email jika ada)*.
